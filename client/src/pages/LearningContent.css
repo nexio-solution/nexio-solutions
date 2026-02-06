@@ -1,0 +1,98 @@
+.learning-content-page {
+  padding: 40px 0 80px;
+}
+
+.content-navigation {
+  margin-bottom: 30px;
+}
+
+.back-link {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: gap 0.3s ease;
+}
+
+.back-link:hover {
+  gap: 8px;
+}
+
+.content-article {
+  background: white;
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+  padding: 50px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.content-article-header {
+  margin-bottom: 40px;
+  padding-bottom: 30px;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.content-meta-info {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.content-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.content-description {
+  font-size: 1.2rem;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+.content-body {
+  margin-bottom: 40px;
+}
+
+.content-text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+}
+
+.content-footer {
+  padding-top: 30px;
+  border-top: 2px solid var(--border-color);
+  display: flex;
+  justify-content: center;
+}
+
+.signin-prompt {
+  text-align: center;
+}
+
+.signin-prompt p {
+  color: var(--text-light);
+  margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+  .content-article {
+    padding: 30px 20px;
+  }
+
+  .content-title {
+    font-size: 2rem;
+  }
+
+  .content-text p {
+    font-size: 1rem;
+  }
+}
